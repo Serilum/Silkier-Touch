@@ -1,6 +1,6 @@
 package com.serilum.silkiertouch.neoforge.events;
 
-import com.natamus.collective.functions.WorldFunctions;
+import com.serilum.collective.functions.WorldFunctions;
 import com.serilum.silkiertouch.events.BlockEvents;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.LivingEntity;

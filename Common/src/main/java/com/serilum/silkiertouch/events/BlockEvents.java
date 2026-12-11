@@ -1,8 +1,8 @@
 package com.serilum.silkiertouch.events;
 
-import com.natamus.collective.functions.ItemFunctions;
-import com.natamus.collective.functions.TaskFunctions;
-import com.natamus.collective.services.Services;
+import com.serilum.collective.functions.ItemFunctions;
+import com.serilum.collective.functions.TaskFunctions;
+import com.serilum.collective.services.Services;
 import com.serilum.silkiertouch.config.ConfigHandler;
 import com.serilum.silkiertouch.mixin.CandleCakeBlockAccessor;
 import com.serilum.silkiertouch.util.Util;

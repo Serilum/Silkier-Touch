@@ -1,6 +1,6 @@
 package com.serilum.silkiertouch.mixin;
 
-import com.natamus.collective.services.Services;
+import com.serilum.collective.services.Services;
 import com.serilum.silkiertouch.config.ConfigHandler;
 import com.serilum.silkiertouch.util.Util;
 import net.minecraft.core.BlockPos;

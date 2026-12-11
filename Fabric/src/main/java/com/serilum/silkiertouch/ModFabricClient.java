@@ -1,6 +1,6 @@
 package com.serilum.silkiertouch;
 
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.silkiertouch.util.Reference;
 import net.fabricmc.api.ClientModInitializer;
 

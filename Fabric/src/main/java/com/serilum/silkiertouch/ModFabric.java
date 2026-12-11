@@ -1,8 +1,8 @@
 package com.serilum.silkiertouch;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
-import com.natamus.collective.fabric.callbacks.CollectiveBlockEvents;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
+import com.serilum.collective.fabric.callbacks.CollectiveBlockEvents;
 import com.serilum.silkiertouch.events.BlockEvents;
 import com.serilum.silkiertouch.util.Reference;
 import net.fabricmc.api.ModInitializer;

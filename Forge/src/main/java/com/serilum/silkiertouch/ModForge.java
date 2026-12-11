@@ -1,7 +1,7 @@
 package com.serilum.silkiertouch;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.silkiertouch.forge.config.IntegrateForgeConfig;
 import com.serilum.silkiertouch.forge.events.ForgeBlockEvents;
 import com.serilum.silkiertouch.util.Reference;

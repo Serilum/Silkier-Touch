@@ -1,7 +1,7 @@
 package com.serilum.silkiertouch;
 
-import com.natamus.collective.check.RegisterMod;
-import com.natamus.collective.check.ShouldLoadCheck;
+import com.serilum.collective.check.RegisterMod;
+import com.serilum.collective.check.ShouldLoadCheck;
 import com.serilum.silkiertouch.neoforge.config.IntegrateNeoForgeConfig;
 import com.serilum.silkiertouch.neoforge.events.NeoForgeBlockEvents;
 import com.serilum.silkiertouch.util.Reference;

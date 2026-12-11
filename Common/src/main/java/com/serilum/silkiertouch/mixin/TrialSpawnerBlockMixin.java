@@ -1,6 +1,6 @@
 package com.serilum.silkiertouch.mixin;
 
-import com.natamus.collective.functions.ConfigFunctions;
+import com.serilum.collective.functions.ConfigFunctions;
 import com.serilum.silkiertouch.util.Reference;
 import net.minecraft.world.level.block.TrialSpawnerBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
